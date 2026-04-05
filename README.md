@@ -1,97 +1,169 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# SpotSaver Frontend
 
-# Getting Started
+SpotSaver is a React Native application for discovering and saving your favorite food spots.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## Project Architecture
+This repository contains the mobile frontend code. To view the server-side logic, API documentation, and database schema, visit the backend repository:
 
-## Step 1: Start Metro
+**Backend Repository:** [https://github.com/kaiquan1/spotsaver_backend](https://github.com/kaiquan1/spotsaver_backend)
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+## Screenshots
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+<p align="center">
+  <img src="./src/images/locatenearbyspots.png" width="30%" alt="Home Screen" />
+  <img src="./src/images/viewspotdetails.png" width="30%" alt="Map Discovery" />
+  <img src="./src/images/saveandmanagecollections.png" width="30%" alt="Place Details" />
+</p>
 
-```sh
-# Using npm
-npm start
+## Prerequisites
 
-# OR using Yarn
-yarn start
+Before you begin, ensure you have the following installed:
+
+- **Node.js** (v16 or higher)
+- **npm** or **Yarn**
+- **Java Development Kit (JDK)** 11 or higher
+- **Android Studio** with Android SDK
+- **React Native CLI**: `npm install -g react-native-cli`
+
+## Environment Setup
+
+### 1. Android Studio Setup
+
+1. Download and install [Android Studio](https://developer.android.com/studio)
+2. Open Android Studio and install the following components via SDK Manager:
+   - Android SDK Platform 33 (or higher)
+   - Android SDK Build-Tools
+   - Android Emulator
+   - Android SDK Platform-Tools
+
+3. Set up environment variables:
+   ```bash
+   # Add to your ~/.bashrc or ~/.zshrc
+   export ANDROID_HOME=$HOME/Android/Sdk
+   export PATH=$PATH:$ANDROID_HOME/emulator
+   export PATH=$PATH:$ANDROID_HOME/platform-tools
+   ```
+
+### 2. Clone and Install Dependencies
+
+```bash
+# Clone the repository
+git clone https://github.com/kaiquan1/spotsaver_frontend.git
+cd spotsaver_frontend
+
+# Install dependencies
+npm install
+# OR
+yarn install
 ```
 
-## Step 2: Build and run your app
+### 3. Configure Environment Variables
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+Create a `.env` file in the root directory:
 
-### Android
+```env
+API_KEY=your_google_places_api_key
+MAPBOX_ACCESS_TOKEN=your_mapbox_token
+OUTSCRAPER_API_KEY=your_outscraper_key
+```
 
-```sh
-# Using npm
+### 4. Setup Android Configuration
+
+1. Navigate to the `android` directory and create/update configuration files:
+
+```bash
+cd android
+```
+
+2. Create `local.properties` file if it doesn't exist:
+```properties
+sdk.dir=/path/to/your/Android/Sdk
+```
+
+3. Update `secrets.properties` with your API keys (if needed)
+
+## Building the Application
+
+### Development Build
+
+#### Option 1: Using React Native CLI
+
+```bash
+# Start Metro bundler in one terminal
+npm start
+# OR
+yarn start
+
+# In a new terminal, run the Android build
 npm run android
-
-# OR using Yarn
+# OR
 yarn android
 ```
 
-### iOS
+#### Option 2: Using Android Studio
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+1. Open the `android` folder in Android Studio
+2. Let Gradle sync complete
+3. Click the "Run" button or press `Shift + F10`
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+### Production Build
 
-```sh
-bundle install
+#### Generate Release APK
+
+1. Navigate to the android directory:
+```bash
+cd android
 ```
 
-Then, and every time you update your native dependencies, run:
-
-```sh
-bundle exec pod install
+2. Build the release APK:
+```bash
+./gradlew assembleRelease
 ```
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
-
-```sh
-# Using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
+3. The APK will be located at:
+```
+android/app/build/outputs/apk/release/app-release.apk
 ```
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+#### Generate Release Bundle (AAB)
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+For Google Play Store submission:
 
-## Step 3: Modify your app
+```bash
+cd android
+./gradlew bundleRelease
+```
 
-Now that you have successfully run the app, let's make changes!
+The bundle will be located at:
+```
+android/app/build/outputs/bundle/release/app-release.aab
+```
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+## Running the App
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+### On Android Emulator
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+1. Create an AVD (Android Virtual Device) in Android Studio
+2. Start the emulator
+3. Run: `npm run android` or `yarn android`
 
-## Congratulations! :tada:
+### On Physical Device
 
-You've successfully run and modified your React Native App. :partying_face:
+1. Enable Developer Options on your Android device
+2. Enable USB Debugging
+3. Connect your device via USB
+4. Run: `npm run android` or `yarn android`
 
-### Now what?
+Verify device connection:
+```bash
+adb devices
+```
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
+## Key Technologies
 
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+- **React Native** - Mobile framework
+- **React Navigation** - Navigation library
+- **@rnmapbox/maps** - Map integration
+- **React Native Vector Icons** - Icon library
+- **Axios** - HTTP client
+- **TypeScript** - Type safety
