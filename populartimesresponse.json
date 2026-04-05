@@ -1,0 +1,1038 @@
+{
+  "id": "a-8a768229-4921-4428-8568-8a15e097d4e7",
+  "status": "Success",
+  "data": [
+      [
+          {
+              "query": "ChIJI-8EPkdGzDERPiLQBJ1n9qE",
+              "name": "Hing Kee Bakuteh Jalan Kepong (RHB Branch)",
+              "name_for_emails": "Hing Kee Bakuteh Jalan Kepong Rhb Branch",
+              "place_id": "ChIJI-8EPkdGzDERPiLQBJ1n9qE",
+              "google_id": "0x31cc46473e04ef23:0xa1f6679d04d0223e",
+              "kgmid": "/g/11c71gp0w0",
+              "full_address": "LOT 3541-A JALAN KEPONG BT 7, 52000 Kuala Lumpur, Malaysia",
+              "borough": "Kepong Baru",
+              "street": "LOT 3541-A JALAN KEPONG BT 7",
+              "postal_code": "52000",
+              "area_service": false,
+              "country_code": "MY",
+              "country": "Malaysia",
+              "city": "Kuala Lumpur",
+              "us_state": null,
+              "state": "Federal Territory of Kuala Lumpur",
+              "plus_code": "6PM36J7W+26",
+              "latitude": 3.2126099999999997,
+              "longitude": 101.64559279999999,
+              "h3": "89650544d03ffff",
+              "time_zone": "Asia/Kuala_Lumpur",
+              "popular_times": [
+                  {
+                      "day": 7,
+                      "day_text": "Sunday",
+                      "popular_times": [
+                          {
+                              "hour": 6,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 7,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 8,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 9,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 10,
+                              "percentage": 25,
+                              "title": "Usually not too busy",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 11,
+                              "percentage": 44,
+                              "title": "Usually not too busy",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 12,
+                              "percentage": 54,
+                              "title": "Usually not too busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 13,
+                              "percentage": 55,
+                              "title": "Usually not too busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 14,
+                              "percentage": 48,
+                              "title": "Usually not too busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 15,
+                              "percentage": 45,
+                              "title": "Usually not too busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 16,
+                              "percentage": 51,
+                              "title": "Usually busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 17,
+                              "percentage": 71,
+                              "title": "Usually busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 18,
+                              "percentage": 92,
+                              "title": "Usually busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 19,
+                              "percentage": 100,
+                              "title": "Usually busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 20,
+                              "percentage": 91,
+                              "title": "Usually busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 21,
+                              "percentage": 73,
+                              "title": "Usually busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 22,
+                              "percentage": 54,
+                              "title": "Usually busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 23,
+                              "percentage": 37,
+                              "title": "Usually busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 0,
+                              "percentage": 20,
+                              "title": "Usually not too busy",
+                              "time": "12a"
+                          }
+                      ]
+                  },
+                  {
+                      "day": 1,
+                      "day_text": "Monday",
+                      "popular_times": [
+                          {
+                              "hour": 6,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 7,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 8,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 9,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 10,
+                              "percentage": 13,
+                              "title": "Usually not busy",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 11,
+                              "percentage": 23,
+                              "title": "Usually not too busy",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 12,
+                              "percentage": 31,
+                              "title": "Usually not too busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 13,
+                              "percentage": 33,
+                              "title": "Usually not too busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 14,
+                              "percentage": 29,
+                              "title": "Usually not too busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 15,
+                              "percentage": 26,
+                              "title": "Usually not too busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 16,
+                              "percentage": 27,
+                              "title": "Usually not too busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 17,
+                              "percentage": 35,
+                              "title": "Usually not too busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 18,
+                              "percentage": 49,
+                              "title": "Usually not too busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 19,
+                              "percentage": 60,
+                              "title": "Usually busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 20,
+                              "percentage": 62,
+                              "title": "Usually busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 21,
+                              "percentage": 56,
+                              "title": "Usually busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 22,
+                              "percentage": 46,
+                              "title": "Usually not too busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 23,
+                              "percentage": 35,
+                              "title": "Usually not too busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 0,
+                              "percentage": 20,
+                              "title": "Usually not too busy",
+                              "time": "12a"
+                          }
+                      ]
+                  },
+                  {
+                      "day": 2,
+                      "day_text": "Tuesday",
+                      "popular_times": [
+                          {
+                              "hour": 6,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 7,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 8,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 9,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 10,
+                              "percentage": 8,
+                              "title": "Usually not busy",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 11,
+                              "percentage": 14,
+                              "title": "Usually not busy",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 12,
+                              "percentage": 18,
+                              "title": "Usually not busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 13,
+                              "percentage": 18,
+                              "title": "Usually not busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 14,
+                              "percentage": 17,
+                              "title": "Usually not busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 15,
+                              "percentage": 16,
+                              "title": "Usually not busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 16,
+                              "percentage": 17,
+                              "title": "Usually not busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 17,
+                              "percentage": 22,
+                              "title": "Usually not too busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 18,
+                              "percentage": 30,
+                              "title": "Usually not too busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 19,
+                              "percentage": 34,
+                              "title": "Usually not too busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 20,
+                              "percentage": 34,
+                              "title": "Usually not too busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 21,
+                              "percentage": 29,
+                              "title": "Usually not too busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 22,
+                              "percentage": 23,
+                              "title": "Usually not too busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 23,
+                              "percentage": 18,
+                              "title": "Usually not busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 0,
+                              "percentage": 10,
+                              "title": "Usually not busy",
+                              "time": "12a"
+                          }
+                      ]
+                  },
+                  {
+                      "day": 3,
+                      "day_text": "Wednesday",
+                      "popular_times": [
+                          {
+                              "hour": 6,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 7,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 8,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 9,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 10,
+                              "percentage": 10,
+                              "title": "Usually not busy",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 11,
+                              "percentage": 20,
+                              "title": "Usually not too busy",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 12,
+                              "percentage": 27,
+                              "title": "Usually not too busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 13,
+                              "percentage": 28,
+                              "title": "Usually not too busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 14,
+                              "percentage": 25,
+                              "title": "Usually not too busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 15,
+                              "percentage": 21,
+                              "title": "Usually not too busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 16,
+                              "percentage": 21,
+                              "title": "Usually not too busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 17,
+                              "percentage": 29,
+                              "title": "Usually not too busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 18,
+                              "percentage": 42,
+                              "title": "Usually not too busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 19,
+                              "percentage": 53,
+                              "title": "Usually not too busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 20,
+                              "percentage": 55,
+                              "title": "Usually not too busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 21,
+                              "percentage": 48,
+                              "title": "Usually not too busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 22,
+                              "percentage": 37,
+                              "title": "Usually not too busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 23,
+                              "percentage": 26,
+                              "title": "Usually not too busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 0,
+                              "percentage": 15,
+                              "title": "Usually not busy",
+                              "time": "12a"
+                          }
+                      ]
+                  },
+                  {
+                      "day": 4,
+                      "day_text": "Thursday",
+                      "popular_times": [
+                          {
+                              "hour": 6,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 7,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 8,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 9,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 10,
+                              "percentage": 10,
+                              "title": "Usually not busy",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 11,
+                              "percentage": 19,
+                              "title": "Usually not busy",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 12,
+                              "percentage": 27,
+                              "title": "Usually not too busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 13,
+                              "percentage": 30,
+                              "title": "Usually not too busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 14,
+                              "percentage": 27,
+                              "title": "Usually not too busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 15,
+                              "percentage": 24,
+                              "title": "Usually not too busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 16,
+                              "percentage": 24,
+                              "title": "Usually not too busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 17,
+                              "percentage": 31,
+                              "title": "Usually not too busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 18,
+                              "percentage": 43,
+                              "title": "Usually not too busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 19,
+                              "percentage": 55,
+                              "title": "Usually not too busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 20,
+                              "percentage": 57,
+                              "title": "Usually not too busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 21,
+                              "percentage": 50,
+                              "title": "Usually not too busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 22,
+                              "percentage": 40,
+                              "title": "Usually not too busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 23,
+                              "percentage": 30,
+                              "title": "Usually not too busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 0,
+                              "percentage": 17,
+                              "title": "Usually not busy",
+                              "time": "12a"
+                          }
+                      ]
+                  },
+                  {
+                      "day": 5,
+                      "day_text": "Friday",
+                      "popular_times": [
+                          {
+                              "hour": 6,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 7,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 8,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 9,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 10,
+                              "percentage": 13,
+                              "title": "Usually not busy",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 11,
+                              "percentage": 25,
+                              "title": "Usually not too busy",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 12,
+                              "percentage": 37,
+                              "title": "Usually not too busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 13,
+                              "percentage": 40,
+                              "title": "Usually not too busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 14,
+                              "percentage": 35,
+                              "title": "Usually not too busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 15,
+                              "percentage": 28,
+                              "title": "Usually not too busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 16,
+                              "percentage": 27,
+                              "title": "Usually not too busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 17,
+                              "percentage": 34,
+                              "title": "Usually not too busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 18,
+                              "percentage": 49,
+                              "title": "Usually not too busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 19,
+                              "percentage": 63,
+                              "title": "Usually busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 20,
+                              "percentage": 69,
+                              "title": "Usually busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 21,
+                              "percentage": 65,
+                              "title": "Usually busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 22,
+                              "percentage": 53,
+                              "title": "Usually busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 23,
+                              "percentage": 40,
+                              "title": "Usually not too busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 0,
+                              "percentage": 23,
+                              "title": "Usually not too busy",
+                              "time": "12a"
+                          }
+                      ]
+                  },
+                  {
+                      "day": 6,
+                      "day_text": "Saturday",
+                      "popular_times": [
+                          {
+                              "hour": 6,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 7,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 8,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "6a"
+                          },
+                          {
+                              "hour": 9,
+                              "percentage": 0,
+                              "title": "",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 10,
+                              "percentage": 17,
+                              "title": "Usually not busy",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 11,
+                              "percentage": 29,
+                              "title": "Usually not too busy",
+                              "time": "9a"
+                          },
+                          {
+                              "hour": 12,
+                              "percentage": 38,
+                              "title": "Usually not too busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 13,
+                              "percentage": 42,
+                              "title": "Usually not too busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 14,
+                              "percentage": 39,
+                              "title": "Usually not too busy",
+                              "time": "12p"
+                          },
+                          {
+                              "hour": 15,
+                              "percentage": 34,
+                              "title": "Usually not too busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 16,
+                              "percentage": 37,
+                              "title": "Usually not too busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 17,
+                              "percentage": 54,
+                              "title": "Usually busy",
+                              "time": "3p"
+                          },
+                          {
+                              "hour": 18,
+                              "percentage": 77,
+                              "title": "Usually busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 19,
+                              "percentage": 92,
+                              "title": "Usually busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 20,
+                              "percentage": 91,
+                              "title": "Usually busy",
+                              "time": "6p"
+                          },
+                          {
+                              "hour": 21,
+                              "percentage": 79,
+                              "title": "Usually busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 22,
+                              "percentage": 63,
+                              "title": "Usually busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 23,
+                              "percentage": 48,
+                              "title": "Usually busy",
+                              "time": "9p"
+                          },
+                          {
+                              "hour": 0,
+                              "percentage": 28,
+                              "title": "Usually not too busy",
+                              "time": "12a"
+                          }
+                      ]
+                  },
+                  {
+                      "day": "live",
+                      "percentage": 11,
+                      "title": "Not busy",
+                      "time": 10
+                  }
+              ],
+              "site": null,
+              "phone": "+60 10-215 9733",
+              "type": "Chinese restaurant",
+              "logo": "https://lh5.googleusercontent.com/-6HeBPakBfDI/AAAAAAAAAAI/AAAAAAAAAAA/LTiRHVK8I2o/s44-p-k-no-ns-nd/photo.jpg",
+              "description": "Kepong Bakuteh,local food\n兴记肉骨茶是一家经营了超过20年的古早味肉骨茶店其汤头充满浓浓的药材肉香味，肉骨茶的汤头不会有油腻感。\nHingkee bakuteh jalan kepong has been in business for more than 20 years. Its soup is full of medicinal meat flavor, and the soup will not feel greasy.\n\n总行 ：甲洞大街 （旧雪兰莪巴士站）\n分行 ：甲洞大街 （RHB Bank 同排）",
+              "typical_time_spent": "People typically spend up to 1 hour here",
+              "located_in": null,
+              "located_google_id": null,
+              "category": "restaurants",
+              "subtypes": "Chinese restaurant, Meat dish restaurant",
+              "posts": [
+                  {
+                      "body": "【興記肉骨茶 分行休假通知】\n\n‼️ 【通知】分行（RHB Bank）将休假！\n\n📅 休假时间： 2025年4月14日（星期一） 至 2025年4月17日（星期四）\n\n✅ 恢复营业： 2025年4月18日（星期五）\n\n⚠️ 温馨提醒： ➡️ 总行照常营业！（甲洞大街） 诚邀您前往总行继续享用我们美味的肉骨茶！\n\n【Hing Kee Bakuteh – Branch Closure Notice】\n\n‼️ NOTICE: RHB Bank Branch Closed\n\n📅 Closed: April 14 (Mon) – April 17 (Thu), 2025\n\n✅ Reopen: April 18 (Fri), 2025\n\n⚠️ Main Outlet remains OPEN nearby (Jalan Kepong)! You're warmly welcome to enjoy our delicious Bakuteh at the Main Outlet.\n\n【興記肉骨茶 总行｜甲洞大街 资讯】\n\n(Main Outlet Info – Jalan Kepong)\n\n📍 地址 Address： 121 & 28, Jalan Kepong Metro Prima, 52100 Kepong, Kuala Lumpur （靠近 AEON｜MRT Metro Prima 站步行约8分钟）\n\n⏰ 特别营业时间（仅限 4月14日至17日 | April 14–17 Only）： 每天 11:30 AM – 凌晨 2:30 AM\n\n📞 联系电话 Contact： 03-6262 3794 012-523 3599\n\n📌 地图导航 Map Links： Google Maps: ",
+                      "timestamp": 1744590369,
+                      "link": "https://search.google.com/local/posts?q=Hing+Kee+Bakuteh+Jalan+Kepong+(RHB+Branch)&ludocid=11670629408465494590&lpsid=CIHM0ogKEICAgMDI7__YygE&source=sh/x/localposts&lsig=AB86z5UiIk6D_a5rS5Vl15Oy0vyi",
+                      "image": null
+                  },
+                  {
+                      "body": "⏰️特别通知 新春期间照常营业\n⏰️Special announcement \n👋 星期二 04/02/2025 本店没有休息，照常营业，欢迎各位光临😃\n👋Tuesday 04/02/2025 Our shop is open as usual ，welcome to visit us 😃",
+                      "timestamp": 1738602352,
+                      "link": "https://search.google.com/local/posts?q=Hing+Kee+Bakuteh+Jalan+Kepong+(RHB+Branch)&ludocid=11670629408465494590&lpsid=CIHM0ogKEICAgMCAg4egjAE&source=sh/x/localposts&lsig=AB86z5UiIk6D_a5rS5Vl15Oy0vyi",
+                      "image": null
+                  },
+                  {
+                      "body": "⏰️特别通知\n⏰️Special announcement \n👋 星期二 21/01/2025 本店没有休息，照常营业，欢迎各位光临😃\n👋Tuesday 21/01/2025 Our shop is open as usual ，welcome to visit us 😃",
+                      "timestamp": 1737377664,
+                      "link": "https://search.google.com/local/posts?q=Hing+Kee+Bakuteh+Jalan+Kepong+(RHB+Branch)&ludocid=11670629408465494590&lpsid=CIHM0ogKEICAgID_gNCiQw&source=sh/x/localposts&lsig=AB86z5UiIk6D_a5rS5Vl15Oy0vyi",
+                      "image": null
+                  },
+                  {
+                      "body": "⏰️特别通知\n⏰️Special announcement \n👋 星期二 07/01/1025 本店没有休息，照常营业，欢迎各位光临😃\n👋Tuesday 07/01/2025 Our shop is open as usual ，welcome to visit us 😃",
+                      "timestamp": 1736234582,
+                      "link": "https://search.google.com/local/posts?q=Hing+Kee+Bakuteh+Jalan+Kepong+(RHB+Branch)&ludocid=11670629408465494590&lpsid=CIHM0ogKEICAgIDfwaeTPQ&source=sh/x/localposts&lsig=AB86z5UiIk6D_a5rS5Vl15Oy0vyi",
+                      "image": null
+                  },
+                  {
+                      "body": "⏰️特别通知\n⏰️Special announcement \n👋 星期二 24/12/2024 本店没有休息，照常营业，欢迎各位光临😃\n👋Tuesday 24/12/2024 Our shop is open as usual ，welcome to visit us 😃",
+                      "timestamp": 1734860495,
+                      "link": "https://search.google.com/local/posts?q=Hing+Kee+Bakuteh+Jalan+Kepong+(RHB+Branch)&ludocid=11670629408465494590&lpsid=CIHM0ogKEICAgIDvpf3wwwE&source=sh/x/localposts&lsig=AB86z5UiIk6D_a5rS5Vl15Oy0vyi",
+                      "image": null
+                  },
+                  {
+                      "body": "⏰️特别通知\n⏰️Special announcement \n👋今天 星期二 29/10/2024 本店没有休息，照常营业，欢迎各位光临😃\n👋Today tuesday 29/10/2024 Our shop is open as usual ，welcome to visit us 😃",
+                      "timestamp": 1730188920,
+                      "link": "https://search.google.com/local/posts?q=Hing+Kee+Bakuteh+Jalan+Kepong+(RHB+Branch)&ludocid=11670629408465494590&lpsid=CIHM0ogKEICAgIDX6aGVaA&source=sh/x/localposts&lsig=AB86z5UiIk6D_a5rS5Vl15Oy0vyi",
+                      "image": null
+                  }
+              ],
+              "reviews_tags": [
+                  "michelin",
+                  "herbal",
+                  "oil rice",
+                  "huangjiu",
+                  "gourmand",
+                  "mother wine chicken",
+                  "lighter",
+                  "BKT",
+                  "yellow wine chicken",
+                  "bib"
+              ],
+              "rating": 4.2,
+              "reviews": 1909,
+              "photos_count": 1998,
+              "cid": "11670629408465494590",
+              "reviews_link": "https://search.google.com/local/reviews?placeid=ChIJI-8EPkdGzDERPiLQBJ1n9qE&authuser=0&hl=en&gl=US",
+              "reviews_id": "-6776114665244057026",
+              "photo": "https://lh3.googleusercontent.com/p/AF1QipPmjINhS6tGNsvNVY2NZv1I6IXHA3zJ2O0GesTe=w800-h500-k-no",
+              "street_view": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=-4op4iTixhvkKknAQLNvtQ&cb_client=search.gws-prod.gps&w=1600&h=1000&yaw=225.56604&pitch=0&thumbfov=100",
+              "working_hours_old_format": "Monday:10:30AM-12:30AM|Tuesday:10:30AM-12:30AM|Wednesday:10:30AM-12:30AM|Thursday:10:30AM-12:30AM|Friday:10:30AM-12:30AM|Saturday:10:30AM-12:30AM|Sunday:10:30AM-12:30AM",
+              "working_hours": {
+                  "Monday": "10:30AM-12:30AM",
+                  "Tuesday": "10:30AM-12:30AM",
+                  "Wednesday": "10:30AM-12:30AM",
+                  "Thursday": "10:30AM-12:30AM",
+                  "Friday": "10:30AM-12:30AM",
+                  "Saturday": "10:30AM-12:30AM",
+                  "Sunday": "10:30AM-12:30AM"
+              },
+              "other_hours": null,
+              "business_status": "OPERATIONAL",
+              "about": {
+                  "Service options": {
+                      "Outdoor seating": true,
+                      "Curbside pickup": true,
+                      "Delivery": true,
+                      "Takeout": true,
+                      "Dine-in": true
+                  },
+                  "Highlights": {
+                      "Great tea selection": true
+                  },
+                  "Popular for": {
+                      "Breakfast": true,
+                      "Lunch": true,
+                      "Dinner": true,
+                      "Solo dining": true
+                  },
+                  "Accessibility": {
+                      "Wheelchair accessible entrance": true,
+                      "Wheelchair accessible parking lot": false,
+                      "Wheelchair accessible seating": false
+                  },
+                  "Offerings": {
+                      "Alcohol": true,
+                      "Beer": true,
+                      "Late-night food": true,
+                      "Small plates": true
+                  },
+                  "Dining options": {
+                      "Breakfast": true,
+                      "Brunch": true,
+                      "Lunch": true,
+                      "Dinner": true,
+                      "Seating": true
+                  },
+                  "Amenities": {
+                      "Restroom": true
+                  },
+                  "Atmosphere": {
+                      "Casual": true,
+                      "Trendy": true
+                  },
+                  "Crowd": {
+                      "Family-friendly": true,
+                      "Groups": true,
+                      "Tourists": true
+                  },
+                  "Planning": {
+                      "Accepts reservations": true
+                  },
+                  "Payments": {
+                      "Cash-only": true
+                  },
+                  "Children": {
+                      "Good for kids": true
+                  },
+                  "Parking": {
+                      "Free parking lot": true,
+                      "Free street parking": true,
+                      "Paid street parking": true
+                  }
+              },
+              "range": "RM 20–40",
+              "reviews_per_score": null,
+              "reviews_per_score_1": null,
+              "reviews_per_score_2": null,
+              "reviews_per_score_3": null,
+              "reviews_per_score_4": null,
+              "reviews_per_score_5": null,
+              "reservation_links": null,
+              "booking_appointment_link": null,
+              "menu_link": null,
+              "order_links": null,
+              "owner_id": "101869310380715442631",
+              "verified": true,
+              "owner_title": "Hing Kee Bakuteh Jalan Kepong",
+              "owner_link": "https://www.google.com/maps/contrib/101869310380715442631",
+              "location_link": "https://www.google.com/maps/place/Hing+Kee+Bakuteh+Jalan+Kepong+%28RHB+Branch%29/@3.2126099999999997,101.64559279999999,14z/data=!4m8!1m2!2m1!1sHing+Kee+Bakuteh+Jalan+Kepong+%28RHB+Branch%29!3m4!1s0x31cc46473e04ef23:0xa1f6679d04d0223e!8m2!3d3.2126099999999997!4d101.64559279999999",
+              "location_reviews_link": "https://www.google.com/maps/place/Hing+Kee+Bakuteh+Jalan+Kepong+%28RHB+Branch%29/@3.2126099999999997,101.64559279999999,13.99z/data=!4m16!1m7!3m6!1s0x31cc46473e04ef23:0xa1f6679d04d0223e!2sHing+Kee+Bakuteh+Jalan+Kepong+%28RHB+Branch%29!8m2!3d3.2126099999999997!4d101.64559279999999!16s%2Fg%2F11ckvg1dmb!3m7!1s0x31cc46473e04ef23:0xa1f6679d04d0223e!8m2!3d3.2126099999999997!4d101.64559279999999!9m1!1b1!16s%2Fg%2F11ckvg1dmb?entry=ttu"
+          }
+      ]
+  ]
+}
